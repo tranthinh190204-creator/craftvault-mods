@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f293a"/>
+      <stop offset="60%" stop-color="#1c6158"/>
+      <stop offset="100%" stop-color="#2ca87a"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="72%" cy="28%" r="28%">
+      <stop offset="0%" stop-color="#eaffcc" stop-opacity="0.9"/>
+      <stop offset="40%" stop-color="#6ef2a8" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#6ef2a8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#sky)"/>
+  <circle cx="460" cy="100" r="140" fill="url(#sun)"/>
+  <rect x="440" y="76" width="44" height="44" fill="#e8ffe0" opacity="0.95"/>
+  <!-- Blocky emerald hills -->
+  <path d="M0 240H80V210H160V185H230V220H320V195H410V170H500V205H580V180H640V360H0Z" fill="#0d4a3a"/>
+  <path d="M0 270H95V245H190V265H285V235H390V255H480V230H565V250H640V360H0Z" fill="#156b4e"/>
+  <path d="M0 300H140V285H260V305H420V280H550V295H640V360H0Z" fill="#1a9461"/>
+  <rect x="0" y="300" width="140" height="12" fill="#32df83"/>
+  <rect x="260" y="305" width="160" height="10" fill="#32df83"/>
+  <rect x="420" y="280" width="130" height="12" fill="#32df83"/>
+  <!-- Trees -->
+  <rect x="112" y="195" width="14" height="50" fill="#5c3d28"/>
+  <rect x="92" y="165" width="54" height="34" fill="#23b868"/>
+  <rect x="102" y="148" width="34" height="20" fill="#41f28c"/>
+  <rect x="498" y="180" width="16" height="50" fill="#5c3d28"/>
+  <rect x="476" y="146" width="60" height="38" fill="#23b868"/>
+  <rect x="488" y="128" width="36" height="22" fill="#41f28c"/>
+  <!-- Floating emerald crystals -->
+  <polygon points="320,96 346,126 320,156 294,126" fill="#58ffa0"/>
+  <polygon points="320,96 346,126 320,156" fill="#1bd96a"/>
+  <rect x="240" y="122" width="10" height="10" fill="#a8ffd0" opacity="0.85"/>
+  <rect x="388" y="140" width="8" height="8" fill="#a8ffd0" opacity="0.7"/>
+</svg>
