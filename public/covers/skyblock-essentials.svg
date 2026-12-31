@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1e3a5f"/>
+      <stop offset="55%" stop-color="#2e6f95"/>
+      <stop offset="100%" stop-color="#0f2537"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#bg)"/>
+  <!-- Clouds -->
+  <rect x="64" y="64" width="140" height="28" fill="#e0f2fe" opacity="0.45"/>
+  <rect x="438" y="88" width="150" height="26" fill="#e0f2fe" opacity="0.4"/>
+  <rect x="120" y="294" width="180" height="24" fill="#e0f2fe" opacity="0.25"/>
+  <!-- Floating Sky Island -->
+  <g transform="translate(320,185)">
+    <rect x="-112" y="-12" width="224" height="28" fill="#34d399"/>
+    <rect x="-112" y="16" width="224" height="26" fill="#92400e"/>
+    <rect x="-86" y="42" width="172" height="28" fill="#78350f"/>
+    <rect x="-56" y="70" width="112" height="24" fill="#57534e"/>
+    <rect x="-26" y="94" width="52" height="20" fill="#44403c"/>
+    <!-- Tree -->
+    <rect x="-64" y="-76" width="24" height="64" fill="#78350f"/>
+    <rect x="-98" y="-120" width="92" height="48" fill="#10b981"/>
+    <rect x="-80" y="-146" width="56" height="28" fill="#34d399"/>
+    <!-- Chest -->
+    <rect x="34" y="-44" width="44" height="32" fill="#b45309"/>
+    <rect x="34" y="-30" width="44" height="6" fill="#451a03"/>
+    <rect x="52" y="-32" width="8" height="12" fill="#fde047"/>
+  </g>
+</svg>
