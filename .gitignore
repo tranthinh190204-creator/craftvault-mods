@@ -1,0 +1,27 @@
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs & temp files
+*.log
+*.tmp
+*.bak
+*.temp
+
+# Local artifacts / archives
+*.zip
+*.rar
+*.7z
+
+# Node (in case used later)
+node_modules/
+npm-debug.log*
